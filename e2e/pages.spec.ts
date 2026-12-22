@@ -2,7 +2,7 @@ import { data } from './fixture';
 import { pages } from './pages';
 import { expect, menu, open, resultCount, test } from './test';
 
-const lastVideo = data.videos[337];
+const lastVideo = data.videos[339];
 
 for (const { path, ready } of pages) {
   test(`${path} がエラーなしで開く`, async ({ page }) => {
