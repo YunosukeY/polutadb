@@ -73,7 +73,12 @@ const OldReleases: FCWithChildren = ({ children }) => {
 
 const ReleaseArray: React.ReactNode[] = [
   <>
-    <Date date='2026/12/11' />
+    <Date date='2026/12/26' />
+    <AddData />
+    <AddVideo videoId={340} />
+  </>,
+  <>
+    <Date date='2026/12/22' />
     <AddData />
     <AddVideo videoId={338} />
     <AddVideo videoId={339} />
